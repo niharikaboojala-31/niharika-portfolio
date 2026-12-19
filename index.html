@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Niharika Reddy | Agentic & Generative AI Developer</title>
+  <meta name="description" content="Portfolio of Niharika Reddy, a third-year B.Tech CSE (IoT) student building agentic AI, generative AI, Python and data workflows.">
+  <meta name="theme-color" content="#17182F">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts (optional: the site still works with system fonts if these fail to load) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/anime.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Niharika Reddy, back to top">
+        <span class="brand-mark" aria-hidden="true">NR</span>
+        <span class="brand-name">Niharika Reddy</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a class="nav-cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-role">Agentic AI + Generative AI Developer</p>
+          <h1 id="hero-title">Niharika Reddy</h1>
+          <p class="hero-lede">
+            I build AI-powered solutions using Python, connected systems,
+            generative AI and practical web technologies to solve real problems.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="hero-tags" aria-label="Areas of interest">
+            <li>Agentic AI</li>
+            <li>Generative AI</li>
+            <li>LLM Workflows</li>
+            <li>Python & IoT</li>
+          </ul>
+        </div>
+
+        <!-- Decorative agent activity chart, drawn by js/main.js -->
+        <figure class="stream" aria-label="Illustration of an autonomous AI workflow processing actions">
+          <div class="stream-bar">
+            <span class="stream-dot" aria-hidden="true"></span>
+            <span>Agent execution</span>
+            <span class="stream-sim">live simulation</span>
+          </div>
+          <div class="iot-network" aria-hidden="true">
+            <div class="iot-node iot-temperature"><span class="iot-icon">°C</span><span class="iot-label">Temp</span></div>
+            <div class="iot-node iot-motion"><span class="iot-icon">⌁</span><span class="iot-label">Motion</span></div>
+            <div class="iot-node iot-gateway"><span class="iot-icon">◇</span><span class="iot-label">Gateway</span></div>
+          </div>
+          <canvas id="streamCanvas" aria-hidden="true"></canvas>
+          <figcaption class="stream-legend">
+            <span class="key key-raw">Reasoning steps</span>
+            <span class="key key-clean">Agent confidence</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================== ABOUT ============================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid" id="about-grid">
+        <div class="about-photo" id="about-photo">
+          <img src="https://github.com/niharikaboojala-31.png" alt="Niharika Reddy" width="280" height="280" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <div class="avatar" role="img" aria-label="Niharika Reddy profile photo placeholder" style="display:none">NR</div>
+        </div>
+
+        <div class="about-text">
+          <button class="btn btn-ghost edit-toggle owner-edit about-edit-toggle" type="button" data-edit-target="about-grid" aria-expanded="false" hidden><span aria-hidden="true">✎</span> Edit about</button>
+          <h2 id="about-title" data-editable>About me</h2>
+          <p data-editable>
+            I am a B.Tech Computer Science and Engineering (IoT) student at Swami Vivekananda Institute of Technology
+            with a 9.55 CGPA. I am building a foundation in software development, data analytics,
+            generative AI and emerging technologies.
+          </p>
+          <p data-editable>
+            My work includes Arduino-based assistive technology and healthcare-focused AI concepts.
+            I enjoy designing practical solutions that combine sensors, embedded systems,
+            image analysis, user-friendly interfaces and strong problem-solving skills.
+          </p>
+          <p data-editable>
+            I am seeking internship opportunities to apply my knowledge in HTML, CSS, Python
+            and SQL, gain practical industry experience and grow in software development
+            and data analytics.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SKILLS ============================== -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head section-head-actions">
+          <div>
+            <h2 id="skills-title">Technical skills</h2>
+            <p>Grouped by the areas I'm building towards.</p>
+          </div>
+          <button class="btn btn-ghost edit-toggle owner-edit" type="button" data-edit-target="skills-grid" aria-expanded="false" hidden><span aria-hidden="true">✎</span> Edit skills</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-group">
+            <h3 data-editable>Programming</h3>
+            <ul class="chips">
+              <li><span class="skill-label" data-editable>C</span></li>
+              <li><span class="skill-label" data-editable>Python</span></li>
+            </ul>
+            <button class="add-item-btn" type="button" data-add-skill hidden>+ Add skill</button>
+          </article>
+
+          <article class="skill-group">
+            <h3 data-editable>Web technologies</h3>
+            <ul class="chips">
+              <li><span class="skill-label" data-editable>HTML</span></li>
+              <li><span class="skill-label" data-editable>CSS</span></li>
+            </ul>
+            <button class="add-item-btn" type="button" data-add-skill hidden>+ Add skill</button>
+          </article>
+
+          <article class="skill-group">
+            <h3 data-editable>Data & databases</h3>
+            <ul class="chips">
+              <li><span class="skill-label" data-editable>SQL</span></li>
+              <li><span class="skill-label" data-editable>Data analytics</span></li>
+            </ul>
+            <button class="add-item-btn" type="button" data-add-skill hidden>+ Add skill</button>
+          </article>
+
+          <article class="skill-group">
+            <h3 data-editable>AI & emerging technologies</h3>
+            <ul class="chips">
+              <li><span class="skill-label" data-editable>Generative AI</span></li>
+              <li><span class="skill-label" data-editable>Agentic AI</span></li>
+            </ul>
+            <button class="add-item-btn" type="button" data-add-skill hidden>+ Add skill</button>
+          </article>
+
+          <article class="skill-group skill-wide">
+            <h3 data-editable>Tools & hardware</h3>
+            <ul class="chips">
+              <li><span class="skill-label" data-editable>Visual Studio Code</span></li>
+              <li><span class="skill-label" data-editable>Git / GitHub</span></li>
+              <li><span class="skill-label" data-editable>Arduino Uno</span></li>
+              <li><span class="skill-label" data-editable>Sensors &amp; embedded systems</span></li>
+            </ul>
+            <button class="add-item-btn" type="button" data-add-skill hidden>+ Add tool</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROJECTS ============================== -->
+    <!-- EDIT: each <article class="project"> is one project card. Copy a whole card to add another.
+         Delete the "ph" class from text once you replace it with real content. -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head section-head-actions">
+          <div>
+            <h2 id="projects-title">Projects</h2>
+            <p>Selected work. Each card links to the code and, where available, a live demo.</p>
+          </div>
+          <button class="btn btn-ghost edit-toggle owner-edit" type="button" data-edit-target="projects-grid" aria-expanded="false" hidden><span aria-hidden="true">✎</span> Edit projects</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+
+          <!-- Project 1 (featured: wider card) -->
+          <article class="project project-featured">
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 42h36"/><rect x="10" y="24" width="7" height="14" rx="1.5"/><rect x="21" y="14" width="7" height="24" rx="1.5"/><rect x="32" y="20" width="7" height="18" rx="1.5"/></svg>
+            </div>
+            <div class="project-body">
+              <p class="project-type" data-editable>Python backend / AI services</p>
+              <h3 data-editable>Image Analysis Backend</h3>
+              <p data-editable>Built a FastAPI backend with image-prediction endpoints, MATLAB and deep-learning service modules, and SQLite-based upload logging.</p>
+              <p class="project-outcome"><strong>Outcome:</strong> <span data-editable>Created a working backend structure for uploads, analysis responses and persistent prediction records.</span></p>
+              <ul class="chips chips-small">
+                <li data-editable>Python</li><li data-editable>FastAPI</li><li data-editable>SQLAlchemy</li><li data-editable>SQLite</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/niharikaboojala-31/backend" target="_blank" rel="noopener">Code on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project">
+            <div class="project-visual" aria-hidden="true">
+              <!-- Icon: IoT / chip -->
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="20" height="20" rx="3"/><path d="M20 6v8M28 6v8M20 34v8M28 34v8M6 20h8M6 28h8M34 20h8M34 28h8"/></svg>
+            </div>
+            <div class="project-body">
+              <p class="project-type" data-editable>Healthcare AI</p>
+              <h3 data-editable>AI Eye Screening Assistant</h3>
+              <p data-editable>Designed a proposed workflow for diabetic retinopathy screening with retinal image capture, quality checking, AI analysis, risk assessment and doctor review.</p>
+              <ul class="chips chips-small">
+                <li data-editable>Generative AI</li><li data-editable>Image analysis</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/niharikaboojala-31" target="_blank" rel="noopener">GitHub profile</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project project-featured">
+            <div class="project-visual has-image">
+              <img class="project-image" src="assets/images/project3-system-block-diagram.png" alt="System block diagram for the Smart Assistive Traffic Safety Gloves">
+            </div>
+            <div class="project-body">
+              <p class="project-type" data-editable>Internet of Things (IoT) | 2nd-year team project</p>
+              <h3 data-editable>Smart Assistive Traffic Safety Gloves</h3>
+              <p data-editable>Designed an Arduino-based wearable assistive system to help visually impaired people detect nearby obstacles and navigate more safely. An HC-SR04 ultrasonic sensor measures distance, and the Arduino UNO activates a buzzer, vibration motor and LED alert.</p>
+              <p class="project-outcome"><strong>Outcome:</strong> <span data-editable>Developed a working wearable prototype that provides audio, vibration and visual feedback while operating from a battery-powered 20–400 cm obstacle-detection range.</span></p>
+              <ul class="chips chips-small">
+                <li data-editable>Arduino UNO</li><li data-editable>HC-SR04</li><li data-editable>C/C++</li><li data-editable>Arduino IDE</li><li data-editable>Embedded systems</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Code on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project">
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="18" width="12" height="12" rx="3"/><path d="M24 6v12M24 30v12M6 24h12M30 24h12M10 10l8 8M30 30l8 8M38 10l-8 8M18 30l-8 8"/><circle cx="24" cy="24" r="3"/></svg>
+            </div>
+            <div class="project-body">
+              <p class="project-type" data-editable>AI Automation / Multi-Agent Systems | August 2026</p>
+              <h3 data-editable>AI Business Operations Agent</h3>
+              <p data-editable>A hub-and-spoke multi-agent workflow built in n8n that centralizes and automates support ticket analysis, HR workflows, data analytics and daily or weekly business reporting.</p>
+              <p class="project-outcome"><strong>Outcome:</strong> <span data-editable>A centralized manager routing agent delegates incoming requests to specialized Customer Support, HR, Data Analytics and Report sub-agents, reducing manual operational overhead.</span></p>
+              <ul class="chips chips-small">
+                <li data-editable>n8n</li><li data-editable>Generative AI</li><li data-editable>Multi-Agent Systems</li><li data-editable>Workflow Automation</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Code on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <button class="add-item-btn project-add-btn" type="button" data-add-project hidden>+ Add project</button>
+      </div>
+    </section>
+
+    <!-- ============================== CERTIFICATIONS AND ACHIEVEMENTS ============================== -->
+    <!-- EDIT: replace the placeholders. Delete any card you don't need. -->
+    <section class="section section-alt" id="achievements" aria-labelledby="ach-title">
+      <div class="container">
+        <div class="section-head section-head-actions">
+          <div>
+            <h2 id="ach-title">Certifications and achievements</h2>
+            <p>Add only what you have earned. Link each certificate if you can.</p>
+          </div>
+          <button class="btn btn-ghost edit-toggle owner-edit" type="button" data-edit-target="achievements-grid" aria-expanded="false" hidden><span aria-hidden="true">✎</span> Edit achievements</button>
+        </div>
+
+        <div class="two-col" id="achievements-grid">
+          <div>
+            <h3 class="col-title">Certifications</h3>
+            <ul class="entry-list">
+              <li class="entry">
+                <p class="entry-title" data-editable>Data Analytics Job Simulation</p>
+                <p class="entry-meta" data-editable>Issued by Forage</p>
+              </li>
+              <li class="entry">
+                <p class="entry-title" data-editable>Gen AI and AI Agent Course</p>
+                <p class="entry-meta" data-editable>Issued by Cynohub</p>
+              </li>
+              <li class="entry">
+                <p class="entry-title" data-editable>Smart India Hackathon 2026 Internal Round</p>
+                <p class="entry-meta" data-editable>Issued by SVIT</p>
+              </li>
+            </ul>
+            <button class="add-item-btn" type="button" data-add-certificate hidden>+ Add certificate</button>
+          </div>
+
+          <div>
+            <h3 class="col-title">Achievements</h3>
+            <ul class="entry-list">
+              <li class="entry">
+                <p class="entry-title" data-editable>Smart India Hackathon 2026 Internal Round</p>
+                <p class="entry-meta" data-editable>Issued by SVIT</p>
+              </li>
+            </ul>
+            <button class="add-item-btn" type="button" data-add-achievement hidden>+ Add achievement</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== EDUCATION ============================== -->
+    <!-- This is a real sequence over time, so it is shown as a timeline. -->
+    <section class="section" id="education" aria-labelledby="edu-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="edu-title">Education</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <p class="timeline-when">2024 to 2028</p>
+            <h3>B.Tech, Computer Science and Engineering (IoT)</h3>
+            <p class="timeline-where">Swami Vivekananda Institute of Technology</p>
+            <p>CGPA: 9.55</p>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-when">2022 to 2024</p>
+            <h3>Intermediate / 12th grade</h3>
+            <p class="timeline-where">Narayana Junior College</p>
+            <p>CGPA: 9.7</p>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-when">2022</p>
+            <h3>10th grade</h3>
+            <p class="timeline-where">Krishnaveni Talent School</p>
+            <p>CGPA: 9.7</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== RESUME ============================== -->
+    <section class="section section-alt" id="resume" aria-labelledby="resume-title">
+      <div class="container">
+        <div class="resume-card">
+          <div>
+            <h2 id="resume-title">Resume</h2>
+            <p>My education, skills and projects in one document.</p>
+            <!-- The resume PDF is stored in assets/resume/ using this exact name. -->
+            <p class="resume-note">Updated resume available as PDF.</p>
+          </div>
+          <a class="btn btn-primary" href="assets/resume/Niharika_Reddy_Resume.pdf" download>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+            Download resume (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <!-- EDIT: replace the three placeholder links below with your real ones. -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="contact-title">Contact</h2>
+          <p>Questions, ideas or opportunities? Send me a message.</p>
+        </div>
+
+        <ul class="contact-list">
+          <li>
+            <div class="contact-card">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Hyderabad, Telangana, India</span>
+            </div>
+          </li>
+          <li>
+            <a class="contact-card" href="mailto:niharikaboojala@gmail.com">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">niharikaboojala@gmail.com</span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-card" href="https://www.linkedin.com/in/boojala-niharika-067227417" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9.75h4v11.5H3zM9.75 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4z"/></svg>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/boojala-niharika-067227417</span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-card" href="https://github.com/niharikaboojala-31" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.35 1.08 2.92.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 015 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0012 2z"/></svg>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/niharikaboojala-31</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Niharika Reddy</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
