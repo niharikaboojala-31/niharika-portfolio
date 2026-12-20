@@ -94,7 +94,7 @@
     <section class="section" id="about" aria-labelledby="about-title">
       <div class="container about-grid" id="about-grid">
         <div class="about-photo" id="about-photo">
-          <img src="https://github.com/niharikaboojala-31.png" alt="Niharika Reddy" width="280" height="280" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <img src="assets/images/owner-profile.jpg" alt="Niharika Reddy" width="280" height="280" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
           <div class="avatar" role="img" aria-label="Niharika Reddy profile photo placeholder" style="display:none">NR</div>
         </div>
 
@@ -136,7 +136,7 @@
             <h3 data-editable>Programming</h3>
             <ul class="chips">
               <li><span class="skill-label" data-editable>C</span></li>
-              <li><span class="skill-label" data-editable>Python</span></li>
+              <li class="has-certificate"><img class="skill-certificate" src="assets/images/python-certificate.jpg" alt="Python skill certificate"><span class="skill-label" data-editable>Python</span></li>
             </ul>
             <button class="add-item-btn" type="button" data-add-skill hidden>+ Add skill</button>
           </article>
@@ -197,30 +197,10 @@
 
         <div class="projects-grid" id="projects-grid">
 
-          <!-- Project 1 (featured: wider card) -->
-          <article class="project project-featured">
-            <div class="project-visual" aria-hidden="true">
-              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 42h36"/><rect x="10" y="24" width="7" height="14" rx="1.5"/><rect x="21" y="14" width="7" height="24" rx="1.5"/><rect x="32" y="20" width="7" height="18" rx="1.5"/></svg>
-            </div>
-            <div class="project-body">
-              <p class="project-type" data-editable>Python backend / AI services</p>
-              <h3 data-editable>Image Analysis Backend</h3>
-              <p data-editable>Built a FastAPI backend with image-prediction endpoints, MATLAB and deep-learning service modules, and SQLite-based upload logging.</p>
-              <p class="project-outcome"><strong>Outcome:</strong> <span data-editable>Created a working backend structure for uploads, analysis responses and persistent prediction records.</span></p>
-              <ul class="chips chips-small">
-                <li data-editable>Python</li><li data-editable>FastAPI</li><li data-editable>SQLAlchemy</li><li data-editable>SQLite</li>
-              </ul>
-              <div class="project-links">
-                <a href="https://github.com/niharikaboojala-31/backend" target="_blank" rel="noopener">Code on GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 2 -->
+          <!-- Project 1 -->
           <article class="project">
-            <div class="project-visual" aria-hidden="true">
-              <!-- Icon: IoT / chip -->
-              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="20" height="20" rx="3"/><path d="M20 6v8M28 6v8M20 34v8M28 34v8M6 20h8M6 28h8M34 20h8M34 28h8"/></svg>
+            <div class="project-visual has-image">
+              <img class="project-image" src="assets/images/ai-eye-screening-project.jpg" alt="AI eye screening project preview">
             </div>
             <div class="project-body">
               <p class="project-type" data-editable>Healthcare AI</p>
@@ -235,10 +215,10 @@
             </div>
           </article>
 
-          <!-- Project 3 -->
+          <!-- Project 2 -->
           <article class="project project-featured">
             <div class="project-visual has-image">
-              <img class="project-image" src="assets/images/project3-system-block-diagram.png" alt="System block diagram for the Smart Assistive Traffic Safety Gloves">
+              <img class="project-image" src="assets/images/project3-system-block-diagram.png" alt="System block diagram for the Smart Assistive Safety Gloves">
             </div>
             <div class="project-body">
               <p class="project-type" data-editable>Internet of Things (IoT) | 2nd-year team project</p>
@@ -254,10 +234,10 @@
             </div>
           </article>
 
-          <!-- Project 4 -->
+          <!-- Project 3 -->
           <article class="project">
-            <div class="project-visual" aria-hidden="true">
-              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="18" width="12" height="12" rx="3"/><path d="M24 6v12M24 30v12M6 24h12M30 24h12M10 10l8 8M30 30l8 8M38 10l-8 8M18 30l-8 8"/><circle cx="24" cy="24" r="3"/></svg>
+            <div class="project-visual has-image">
+              <img class="project-image" src="assets/images/ai-business-operations-project.jpg" alt="AI business operations agent project preview">
             </div>
             <div class="project-body">
               <p class="project-type" data-editable>AI Automation / Multi-Agent Systems | August 2026</p>
