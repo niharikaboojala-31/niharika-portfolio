@@ -30,6 +30,8 @@ Double-click `index.html`, or in VS Code use the "Live Server" extension.
 6. **Skills.** Replace each `[Add a skill]` chip. Copy a `<li>` line to add more.
 7. **Colors.** Change the values under `/* 1. Theme variables */` at the top of `css/style.css`.
 
+The on-page owner editor saves changes only in that browser's local storage. It does not update the repository or the published site; copy those changes into the source files and push them to GitHub to publish them.
+
 Only add achievements, certificates and project results that are true and that you can back up.
 
 ## Publish for free
